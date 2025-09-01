@@ -1,0 +1,21 @@
+openapi: 3.0.1
+info:
+  title: slackypass
+  description: Repository for Flask Application. Created Automatically!!
+  x-cortex-tag: slackypass
+  x-cortex-git:
+    github:
+      repository: cremerica/slackypass
+  x-cortex-owners:
+  - channel: ""
+    type: SLACK
+  - email: ""
+    type: EMAIL
+  - name: ""
+    provider: CORTEX
+    type: GROUP
+  x-cortex-service-groups:
+  - flask
+  x-cortex-custom-metadata:
+    cortex-template-version: 0.2
+    cortex-generated-timestamp: 2025-09-01T18:19:08.389413055

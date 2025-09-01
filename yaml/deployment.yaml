@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: slackypass-deployment
+  labels:
+    app: slackypass
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: slackypass
+  template:
+    metadata:
+      labels:
+        app: slackypass
+    spec:
+      containers:
+      - name: slackypass
+        image: nginx:1.21
+        ports:
+        - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: slackypass-service
+spec:
+  selector:
+    app: slackypass
+  ports:
+  - port: 80
+    targetPort: 80
+  type: LoadBalancer
